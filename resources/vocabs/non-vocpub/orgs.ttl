@@ -1527,6 +1527,7 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/03d075b9-3ba6-4d7c-9316-863e29c889cb>
     a skos:Concept, schema:Organization ;
+    skos:definition "North West Local Land Services as known by MERIT"@en ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1538,6 +1539,9 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/0a23c131-f508-4ee7-bea4-291aba1f52e2>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=53032039445> ;
+    skos:definition "Natural Resource Management Australia Ltd, trading as Rangelands NRM as known by MERIT"@en ;
+    skos:notation "53032039445"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1549,6 +1553,7 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/0ae61cc9-bf8e-4905-920e-038c6bbca3c4>
     a skos:Concept, schema:Organization ;
+    skos:definition "Murray Local Land Services as known by MERIT"@en ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1560,6 +1565,9 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/199013fc-62c9-4b18-b1d0-12afb357cd78>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=55218240014> ;
+    skos:definition "Glenelg-Hopkins Catchment Management Authority as known by MERIT"@en ;
+    skos:notation "55218240014"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1571,17 +1579,21 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/1997bac2-6d77-44e4-a5c0-9bb5104091b3>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=81945386953> ;
+    skos:definition "Melbourne Water Corporation as known by MERIT"@en ;
+    skos:notation "81945386953"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
-    skos:prefLabel "MELBOURNE WATER CORPORATION"@en ;
+    skos:prefLabel "Melbourne Water Corporation"@en ;
     schema:identifier "https://ror.org/01r7sqp31"^^id:ror ;
-    schema:url "http://www.melbournewater.com.au/Pages/home.aspx"^^xsd:anyURI ;
+    schema:url "https://www.melbournewater.com.au/"^^xsd:anyURI ;
     skos:topConceptOf cs: ;
-    schema:name "MELBOURNE WATER CORPORATION" .
+    schema:name "Melbourne Water Corporation" .
 
 <https://linked.data.gov.au/dataset/bdr/org/28b9d88a-98eb-48fd-824f-8f65b2a5c75e>
     a skos:Concept, schema:Organization ;
+    skos:definition "Central West Local Land Services as known by MERIT"@en ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1593,6 +1605,9 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/2c539bfe-1ed2-44f4-b305-e29cba30f53e>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=27811602364> ;
+    skos:definition "Mallee Catchment Management Authority as known by MERIT"@en ;
+    skos:notation "27811602364"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1604,6 +1619,9 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/2c7a21c8-b431-43e2-969f-631eaf9b9b71>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=89184039725> ;
+    skos:definition "Goulburn Broken Catchment Management Authority as known by MERIT"@en ;
+    skos:notation "89184039725"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1616,6 +1634,9 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/3201d911-5739-429f-ac03-1ca7cb246afc>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=83900830261> ;
+    skos:definition "Wimmera Catchment Management Authority as known by MERIT"@en ;
+    skos:notation "83900830261"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1627,6 +1648,9 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/353869cd-28ef-44ab-9e0c-af0904db0384>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=77806505566> ;
+    skos:definition "5 Rivers NRM as known by MERIT"@en ;
+    skos:notation "77806505566"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1638,6 +1662,9 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/35b123b3-e7d7-4cd1-a729-77b5ca568730>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=40627143202> ;
+    skos:definition "Southern Queensland Natural Resources Management Ltd. as known by MERIT"@en ;
+    skos:notation "40627143202"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1650,6 +1677,9 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/390e9461-b68f-4628-a172-d34ebf7d72c7>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=61661518664> ;
+    skos:definition "Wheatbelt Natural Resource Management Incorporated as known by MERIT"@en ;
+    skos:notation "61661518664"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1660,6 +1690,9 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/419daa65-d5d1-418c-b4ed-3dc290bd9710>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=38323082163> ;
+    skos:definition "Desert Channels Queensland Ltd as known by MERIT"@en ;
+    skos:notation "38323082163"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1671,6 +1704,9 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/466e4c0e-a66b-43f6-9970-61917b429db1>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=34256534106> ;
+    skos:definition "Limestone Coast Landscape Board as known by MERIT"@en ;
+    skos:notation "34256534106"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1682,18 +1718,22 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/537a5735-d61c-4b9b-bfeb-25ca414ebc24>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=53106385899> ;
+    skos:definition "Far North Queensland NRM Ltd as known by MERIT"@en ;
+    skos:notation "53106385899"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
     skos:prefLabel "Far North Queensland NRM Ltd"@en ;
     skos:altLabel "Terrain NRM" ;
     skos:topConceptOf cs: ;
-    schema:url "https://nrmregionsaustralia.com.au/region/terrain-nrm/"^^xsd:anyURI ;
+    schema:url "https://terrain.org.au/"^^xsd:anyURI ;
     schema:name "Far North Queensland NRM Ltd" ;
     schema:alternateName "Terrain NRM" .
 
 <https://linked.data.gov.au/dataset/bdr/org/5899f65a-e6fa-4fb2-901d-f865a70e89fa>
     a skos:Concept, schema:Organization ;
+    skos:definition "Central Tablelands Local Land Services as known by MERIT"@en ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1705,6 +1745,9 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/5bd961c7-4557-4f30-b124-f3d88c3e32d3>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=83450552896> ;
+    skos:definition "Northern And Yorke Landscape Board as known by MERIT"@en ;
+    skos:notation "83450552896"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1716,6 +1759,9 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/5d01a7b0-6e7e-4bd2-ae2c-b590a0d8b4a4>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=86724656359> ;
+    skos:definition "South West Catchments Council as known by MERIT"@en ;
+    skos:notation "86724656359"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1727,17 +1773,23 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/6d58497f-4fd7-48e4-8c10-988939452bf8>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=86704088698> ;
+    skos:definition "NRM South as known by MERIT"@en ;
+    skos:notation "86704088698"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
-    skos:prefLabel "NRM SOUTH"@en ;
+    skos:prefLabel "NRM South"@en ;
     schema:identifier "https://ror.org/04yt2bq22"^^id:ror ;
     schema:url "https://www.nrmsouth.org.au"^^xsd:anyURI ;
     skos:topConceptOf cs: ;
-    schema:name "NRM SOUTH" .
+    schema:name "NRM South" .
 
 <https://linked.data.gov.au/dataset/bdr/org/6e2b80f4-0660-4ed1-8414-e329e16b081a>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=53229361440> ;
+    skos:definition "North East Catchment Management Authority as known by MERIT"@en ;
+    skos:notation "53229361440"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1749,6 +1801,9 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/71ea20cd-6f5d-41cd-8ce6-d0016b7e2781>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=86015680466> ;
+    skos:definition "Northern Tasmanian Natural Resource Management Association Inc. as known by MERIT"@en ;
+    skos:notation "86015680466"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1760,6 +1815,9 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/83242356-b5ff-4172-8ce6-6ee345d1cccf>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=60355974029> ;
+    skos:definition "Corangamite Catchment Management Authority as known by MERIT"@en ;
+    skos:notation "60355974029"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1771,6 +1829,9 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/84e78d51-ae51-4503-b0ce-b852b050d915>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=94106450355> ;
+    skos:definition "Northern Gulf Resource Management Group Ltd T/A as Gulf Savannah NRM as known by MERIT"@en ;
+    skos:notation "94106450355"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1784,6 +1845,9 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/93c7482a-03b0-4d7d-82c4-62dde0c3c67c>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=76642201841> ;
+    skos:definition "Eyre Peninsula Landscape Board as known by MERIT"@en ;
+    skos:notation "76642201841"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1795,6 +1859,7 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/9b00bbcb-7055-44d5-b4f4-3cfeba9f9274>
     a skos:Concept, schema:Organization ;
+    skos:definition "Hunter Local Land Services as known by MERIT"@en ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1806,6 +1871,7 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/b5839b6e-15f2-4c7f-ac3a-09c6f0c2203a>
     a skos:Concept, schema:Organization ;
+    skos:definition "Western Local Land Services as known by MERIT"@en ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1817,6 +1883,9 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/bc371753-b6e4-449a-8e1d-80a0eab4be64>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=88062514481> ;
+    skos:definition "West Gippsland Catchment Management Authority as known by MERIT"@en ;
+    skos:notation "88062514481"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1828,6 +1897,9 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/bdc89276-1d5c-46b2-af37-fc896308578a>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=15441877135> ;
+    skos:definition "Northern Agricultural Catchments Council Incorporated as known by MERIT"@en ;
+    skos:notation "15441877135"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1838,6 +1910,7 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/c424d98b-0562-42d9-8c70-4876e0f2bbf1>
     a skos:Concept, schema:Organization ;
+    skos:definition "South East Local Land Services as known by MERIT"@en ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1849,6 +1922,9 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/d693dbef-2d94-4caa-a31d-29c5d6eaf520>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=15030795778> ;
+    skos:definition "Southern Gulf NRM Ltd as known by MERIT"@en ;
+    skos:notation "15030795778"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1860,6 +1936,9 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/df445486-dcec-4e87-9bf8-47a5c85c0906>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=72411984201> ;
+    skos:definition "East Gippsland Catchment Management Authority as known by MERIT"@en ;
+    skos:notation "72411984201"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1871,6 +1950,7 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/e7d4f7f4-7509-49f5-96ac-c5a7a67ff31e>
     a skos:Concept, schema:Organization ;
+    skos:definition "Northern Tablelands Local Land Services as known by MERIT"@en ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1882,6 +1962,9 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/ead15dea-c4a1-4751-b003-468e520bc973>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=30802469401> ;
+    skos:definition "Fitzroy Basin Association Limited as known by MERIT"@en ;
+    skos:notation "30802469401"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1893,6 +1976,9 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/f59fd4aa-253d-404b-bd66-ddad0f68756e>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=15144005229> ;
+    skos:definition "Burnett Mary Regional Group For Natural Resource Management Ltd as known by MERIT"@en ;
+    skos:notation "15144005229"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -1904,6 +1990,9 @@ This is one of the successor Departments to the Department of Agriculture, Water
 
 <https://linked.data.gov.au/dataset/bdr/org/fd6f2c9d-9531-4302-868a-1276a1adcd94>
     a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=43781945884> ;
+    skos:definition "South Coast Natural Resource Management Inc. as known by MERIT"@en ;
+    skos:notation "43781945884"^^id:ausbn ;
     rdfs:isDefinedBy cs: ;
     skos:inScheme cs: ;
     skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
@@ -2070,7 +2159,11 @@ cs:
         <https://linked.data.gov.au/org/wmbaustralia> ,
         <https://linked.data.gov.au/org/wwf-australia> ;
     skos:historyNote
-        """2026-07: Made VocPub valid
+        """2026-11: Added 35 MERIT recipient organisations
+
+2026-12: Added ROR identifiers, parent organisations and history notes; reconciled ABNs and source links
+
+2026-07: Made VocPub valid
 
 2026-05: Updated following BDR reference data audit ,
 
