@@ -127,515 +127,6 @@ ror:030c92375
     schema:url "https://kurrawong.ai"^^xsd:anyURI ;
 .
 
-<https://linked.data.gov.au/dataset/bdr/org/03d075b9-3ba6-4d7c-9316-863e29c889cb>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    skos:definition "North West Local Land Services as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:prefLabel "North West Local Land Services"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "North West Local Land Services" ;
-    schema:url <https://www.nsw.gov.au/departments-and-agencies/local-land-services/lls-regions/north-west> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/0a23c131-f508-4ee7-bea4-291aba1f52e2>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=53032039445> ;
-    skos:definition "Natural Resource Management Australia Ltd, trading as Rangelands NRM as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "53032039445"^^id:ausbn ;
-    skos:prefLabel "Natural Resource Management Australia Ltd, trading as Rangelands NRM"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Natural Resource Management Australia Ltd, trading as Rangelands NRM" ;
-    schema:url <https://rangelandsnrm.com.au/> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/0ae61cc9-bf8e-4905-920e-038c6bbca3c4>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    skos:definition "Murray Local Land Services as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:prefLabel "Murray Local Land Services"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Murray Local Land Services" ;
-    schema:url <https://www.nsw.gov.au/departments-and-agencies/local-land-services/lls-regions/murray> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/199013fc-62c9-4b18-b1d0-12afb357cd78>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=55218240014> ;
-    skos:definition "Glenelg-Hopkins Catchment Management Authority as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "55218240014"^^id:ausbn ;
-    skos:prefLabel "Glenelg-Hopkins Catchment Management Authority"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Glenelg-Hopkins Catchment Management Authority" ;
-    schema:url <https://www.ghcma.vic.gov.au/> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/1997bac2-6d77-44e4-a5c0-9bb5104091b3>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=81945386953> ;
-    skos:definition "Melbourne Water Corporation as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "81945386953"^^id:ausbn ;
-    skos:prefLabel "Melbourne Water Corporation"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Melbourne Water Corporation" ;
-    schema:url <https://www.melbournewater.com.au/> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/28b9d88a-98eb-48fd-824f-8f65b2a5c75e>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    skos:definition "Central West Local Land Services as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:prefLabel "Central West Local Land Services"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Central West Local Land Services" ;
-    schema:url <https://www.nsw.gov.au/departments-and-agencies/local-land-services/lls-regions/central-west> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/2c539bfe-1ed2-44f4-b305-e29cba30f53e>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=27811602364> ;
-    skos:definition "Mallee Catchment Management Authority as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "27811602364"^^id:ausbn ;
-    skos:prefLabel "Mallee Catchment Management Authority"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Mallee Catchment Management Authority" ;
-    schema:url <https://malleecma.com.au/> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/2c7a21c8-b431-43e2-969f-631eaf9b9b71>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=89184039725> ;
-    skos:definition "Goulburn Broken Catchment Management Authority as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "89184039725"^^id:ausbn ;
-    skos:prefLabel "Goulburn Broken Catchment Management Authority"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Goulburn Broken Catchment Management Authority" ;
-    schema:url <https://www.gbcma.vic.gov.au/> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/3201d911-5739-429f-ac03-1ca7cb246afc>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=83900830261> ;
-    skos:definition "Wimmera Catchment Management Authority as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "83900830261"^^id:ausbn ;
-    skos:prefLabel "Wimmera Catchment Management Authority"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Wimmera Catchment Management Authority" ;
-    schema:url <https://wcma.vic.gov.au/> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/353869cd-28ef-44ab-9e0c-af0904db0384>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=77806505566> ;
-    skos:definition "5 Rivers NRM as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "77806505566"^^id:ausbn ;
-    skos:prefLabel "5 Rivers NRM"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "5 Rivers NRM" ;
-    schema:url <https://peel-harvey.org.au/> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/35b123b3-e7d7-4cd1-a729-77b5ca568730>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=40627143202> ;
-    skos:definition "Southern Queensland Natural Resources Management Ltd. as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "40627143202"^^id:ausbn ;
-    skos:prefLabel "Southern Queensland Natural Resources Management Ltd."@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Southern Queensland Natural Resources Management Ltd." ;
-    schema:url <https://www.sqlandscapes.org.au/> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/390e9461-b68f-4628-a172-d34ebf7d72c7>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=61661518664> ;
-    skos:definition "Wheatbelt Natural Resource Management Incorporated as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "61661518664"^^id:ausbn ;
-    skos:prefLabel "Wheatbelt Natural Resource Management Incorporated"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Wheatbelt Natural Resource Management Incorporated" ;
-    schema:url <https://www.wheatbeltnrm.org.au/> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/419daa65-d5d1-418c-b4ed-3dc290bd9710>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=38323082163> ;
-    skos:definition "Desert Channels Queensland Ltd as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "38323082163"^^id:ausbn ;
-    skos:prefLabel "Desert Channels Queensland Ltd"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Desert Channels Queensland Ltd" ;
-    schema:url <https://desertchannels.com.au/> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/466e4c0e-a66b-43f6-9970-61917b429db1>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=34256534106> ;
-    skos:definition "Limestone Coast Landscape Board as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "34256534106"^^id:ausbn ;
-    skos:prefLabel "Limestone Coast Landscape Board"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Limestone Coast Landscape Board" ;
-    schema:url <https://lc.landscape.sa.gov.au/> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/537a5735-d61c-4b9b-bfeb-25ca414ebc24>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=53106385899> ;
-    skos:definition "Far North Queensland NRM Ltd as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "53106385899"^^id:ausbn ;
-    skos:prefLabel "Far North Queensland NRM Ltd"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Far North Queensland NRM Ltd" ;
-    schema:url <https://terrain.org.au/> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/5899f65a-e6fa-4fb2-901d-f865a70e89fa>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    skos:definition "Central Tablelands Local Land Services as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:prefLabel "Central Tablelands Local Land Services"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Central Tablelands Local Land Services" ;
-    schema:url <https://www.nsw.gov.au/departments-and-agencies/local-land-services/lls-regions/central-tablelands> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/5bd961c7-4557-4f30-b124-f3d88c3e32d3>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=83450552896> ;
-    skos:definition "Northern And Yorke Landscape Board as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "83450552896"^^id:ausbn ;
-    skos:prefLabel "Northern And Yorke Landscape Board"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Northern And Yorke Landscape Board" ;
-    schema:url <https://www.landscape.sa.gov.au/ny> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/5d01a7b0-6e7e-4bd2-ae2c-b590a0d8b4a4>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=86724656359> ;
-    skos:definition "South West Catchments Council as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "86724656359"^^id:ausbn ;
-    skos:prefLabel "South West Catchments Council"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "South West Catchments Council" ;
-    schema:url <https://southwestnrm.org.au/> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/6d58497f-4fd7-48e4-8c10-988939452bf8>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=86704088698> ;
-    skos:definition "NRM South as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "86704088698"^^id:ausbn ;
-    skos:prefLabel "NRM South"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "NRM South" ;
-    schema:url <https://nrmsouth.org.au/> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/6e2b80f4-0660-4ed1-8414-e329e16b081a>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=53229361440> ;
-    skos:definition "North East Catchment Management Authority as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "53229361440"^^id:ausbn ;
-    skos:prefLabel "North East Catchment Management Authority"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "North East Catchment Management Authority" ;
-    schema:url <https://www.necma.vic.gov.au/> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/71ea20cd-6f5d-41cd-8ce6-d0016b7e2781>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=86015680466> ;
-    skos:definition "Northern Tasmanian Natural Resource Management Association Inc. as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "86015680466"^^id:ausbn ;
-    skos:prefLabel "Northern Tasmanian Natural Resource Management Association Inc."@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Northern Tasmanian Natural Resource Management Association Inc." ;
-    schema:url <https://nrmnorth.org.au/> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/83242356-b5ff-4172-8ce6-6ee345d1cccf>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=60355974029> ;
-    skos:definition "Corangamite Catchment Management Authority as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "60355974029"^^id:ausbn ;
-    skos:prefLabel "Corangamite Catchment Management Authority"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Corangamite Catchment Management Authority" ;
-    schema:url <https://ccma.vic.gov.au/> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/84e78d51-ae51-4503-b0ce-b852b050d915>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=94106450355> ;
-    skos:definition "Northern Gulf Resource Management Group Ltd T/A as Gulf Savannah NRM as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "94106450355"^^id:ausbn ;
-    skos:prefLabel "Northern Gulf Resource Management Group Ltd T/A as Gulf Savannah NRM"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Northern Gulf Resource Management Group Ltd T/A as Gulf Savannah NRM" ;
-    schema:url <https://gulfsavannahnrm.org/> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/93c7482a-03b0-4d7d-82c4-62dde0c3c67c>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=76642201841> ;
-    skos:definition "Eyre Peninsula Landscape Board as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "76642201841"^^id:ausbn ;
-    skos:prefLabel "Eyre Peninsula Landscape Board"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Eyre Peninsula Landscape Board" ;
-    schema:url <https://www.landscape.sa.gov.au/ep> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/9b00bbcb-7055-44d5-b4f4-3cfeba9f9274>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    skos:definition "Hunter Local Land Services as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:prefLabel "Hunter Local Land Services"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Hunter Local Land Services" ;
-    schema:url <https://www.nsw.gov.au/departments-and-agencies/local-land-services/lls-regions/hunter> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/b5839b6e-15f2-4c7f-ac3a-09c6f0c2203a>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    skos:definition "Western Local Land Services as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:prefLabel "Western Local Land Services"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Western Local Land Services" ;
-    schema:url <https://www.nsw.gov.au/departments-and-agencies/local-land-services/lls-regions/western> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/bc371753-b6e4-449a-8e1d-80a0eab4be64>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=88062514481> ;
-    skos:definition "West Gippsland Catchment Management Authority as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "88062514481"^^id:ausbn ;
-    skos:prefLabel "West Gippsland Catchment Management Authority"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "West Gippsland Catchment Management Authority" ;
-    schema:url <https://wgcma.vic.gov.au/> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/bdc89276-1d5c-46b2-af37-fc896308578a>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=15441877135> ;
-    skos:definition "Northern Agricultural Catchments Council Incorporated as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "15441877135"^^id:ausbn ;
-    skos:prefLabel "Northern Agricultural Catchments Council Incorporated"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Northern Agricultural Catchments Council Incorporated" ;
-    schema:url <https://www.nacc.com.au/> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/c424d98b-0562-42d9-8c70-4876e0f2bbf1>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    skos:definition "South East Local Land Services as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:prefLabel "South East Local Land Services"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "South East Local Land Services" ;
-    schema:url <https://www.nsw.gov.au/departments-and-agencies/local-land-services/lls-regions/south-east> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/d693dbef-2d94-4caa-a31d-29c5d6eaf520>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=15030795778> ;
-    skos:definition "Southern Gulf NRM Ltd as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "15030795778"^^id:ausbn ;
-    skos:prefLabel "Southern Gulf NRM Ltd"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Southern Gulf NRM Ltd" ;
-    schema:url <https://www.southerngulf.com.au/> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/df445486-dcec-4e87-9bf8-47a5c85c0906>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=72411984201> ;
-    skos:definition "East Gippsland Catchment Management Authority as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "72411984201"^^id:ausbn ;
-    skos:prefLabel "East Gippsland Catchment Management Authority"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "East Gippsland Catchment Management Authority" ;
-    schema:url <https://egcma.com.au/> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/e7d4f7f4-7509-49f5-96ac-c5a7a67ff31e>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    skos:definition "Northern Tablelands Local Land Services as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:prefLabel "Northern Tablelands Local Land Services"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Northern Tablelands Local Land Services" ;
-    schema:url <https://www.nsw.gov.au/departments-and-agencies/local-land-services/lls-regions/northern-tablelands> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/ead15dea-c4a1-4751-b003-468e520bc973>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=30802469401> ;
-    skos:definition "Fitzroy Basin Association Limited as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "30802469401"^^id:ausbn ;
-    skos:prefLabel "Fitzroy Basin Association Limited"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Fitzroy Basin Association Limited" ;
-    schema:url <https://fba.org.au/> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/f59fd4aa-253d-404b-bd66-ddad0f68756e>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=15144005229> ;
-    skos:definition "Burnett Mary Regional Group For Natural Resource Management Ltd as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "15144005229"^^id:ausbn ;
-    skos:prefLabel "Burnett Mary Regional Group For Natural Resource Management Ltd"@en ;
-    skos:topConceptOf cs: ;
-    schema:name "Burnett Mary Regional Group For Natural Resource Management Ltd" ;
-    schema:url <https://www.bmrg.org.au/> ;
-.
-
-<https://linked.data.gov.au/dataset/bdr/org/fd6f2c9d-9531-4302-868a-1276a1adcd94>
-    a
-        skos:Concept ,
-        schema:Organization ;
-    rdfs:isDefinedBy cs: ;
-    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=43781945884> ;
-    skos:definition "South Coast Natural Resource Management Inc. as known by MERIT"@en ;
-    skos:inScheme cs: ;
-    skos:notation "43781945884"^^id:ausbn ;
-    skos:prefLabel "South Coast Natural Resource Management Inc."@en ;
-    skos:topConceptOf cs: ;
-    schema:name "South Coast Natural Resource Management Inc." ;
-    schema:url <https://southcoastnrm.com.au/> ;
-.
-
 <https://linked.data.gov.au/org/abs>
     a
         skos:Concept ,
@@ -2034,6 +1525,503 @@ This is one of the successor Departments to the Department of Agriculture, Water
     schema:url "https://www.dcceew.gov.au"^^xsd:anyURI ;
 .
 
+<https://linked.data.gov.au/dataset/bdr/org/03d075b9-3ba6-4d7c-9316-863e29c889cb>
+    a skos:Concept, schema:Organization ;
+    skos:definition "North West Local Land Services as known by MERIT"@en ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "North West Local Land Services"@en ;
+    skos:topConceptOf cs: ;
+    schema:memberOf <https://linked.data.gov.au/org/nsw> ;
+    schema:url "https://www.nsw.gov.au/departments-and-agencies/local-land-services/lls-regions/north-west"^^xsd:anyURI ;
+    schema:name "North West Local Land Services" .
+
+<https://linked.data.gov.au/dataset/bdr/org/0a23c131-f508-4ee7-bea4-291aba1f52e2>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=53032039445> ;
+    skos:definition "Natural Resource Management Australia Ltd, trading as Rangelands NRM as known by MERIT"@en ;
+    skos:notation "53032039445"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Natural Resource Management Australia Ltd"@en ;
+    skos:altLabel "Rangelands NRM" ;
+    skos:topConceptOf cs: ;
+    schema:url "https://rangelandsnrm.com.au"^^xsd:anyURI ;
+    schema:name "Natural Resource Management Australia Ltd, trading as Rangelands NRM" .
+
+<https://linked.data.gov.au/dataset/bdr/org/0ae61cc9-bf8e-4905-920e-038c6bbca3c4>
+    a skos:Concept, schema:Organization ;
+    skos:definition "Murray Local Land Services as known by MERIT"@en ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Murray Local Land Services"@en ;
+    skos:topConceptOf cs: ;
+    schema:memberOf <https://linked.data.gov.au/org/nsw> ;
+    schema:url "https://www.nsw.gov.au/departments-and-agencies/local-land-services/lls-regions/murray"^^xsd:anyURI ;
+    schema:name "Murray Local Land Services" .
+
+<https://linked.data.gov.au/dataset/bdr/org/199013fc-62c9-4b18-b1d0-12afb357cd78>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=55218240014> ;
+    skos:definition "Glenelg-Hopkins Catchment Management Authority as known by MERIT"@en ;
+    skos:notation "55218240014"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Glenelg-Hopkins Catchment Management Authority"@en ;
+    schema:identifier "https://ror.org/01hbe9s95"^^id:ror ;
+    schema:url "https://www.ghcma.vic.gov.au"^^xsd:anyURI ;
+    skos:topConceptOf cs: ;
+    schema:name "Glenelg-Hopkins Catchment Management Authority" .
+
+<https://linked.data.gov.au/dataset/bdr/org/1997bac2-6d77-44e4-a5c0-9bb5104091b3>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=81945386953> ;
+    skos:definition "Melbourne Water Corporation as known by MERIT"@en ;
+    skos:notation "81945386953"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Melbourne Water Corporation"@en ;
+    schema:identifier "https://ror.org/01r7sqp31"^^id:ror ;
+    schema:url "https://www.melbournewater.com.au/"^^xsd:anyURI ;
+    skos:topConceptOf cs: ;
+    schema:name "Melbourne Water Corporation" .
+
+<https://linked.data.gov.au/dataset/bdr/org/28b9d88a-98eb-48fd-824f-8f65b2a5c75e>
+    a skos:Concept, schema:Organization ;
+    skos:definition "Central West Local Land Services as known by MERIT"@en ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Central West Local Land Services"@en ;
+    skos:topConceptOf cs: ;
+    schema:url "https://www.nsw.gov.au/departments-and-agencies/local-land-services/lls-regions/central-west"^^xsd:anyURI ;
+    schema:memberOf <https://linked.data.gov.au/org/nsw> ;
+    schema:name "Central West Local Land Services" .
+
+<https://linked.data.gov.au/dataset/bdr/org/2c539bfe-1ed2-44f4-b305-e29cba30f53e>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=27811602364> ;
+    skos:definition "Mallee Catchment Management Authority as known by MERIT"@en ;
+    skos:notation "27811602364"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Mallee Catchment Management Authority"@en ;
+    skos:topConceptOf cs: ;
+    schema:url "https://malleecma.com.au"^^xsd:anyURI ;
+    schema:identifier "27811602364"^^id:ausbn ;
+    schema:name "Mallee Catchment Management Authority" .
+
+<https://linked.data.gov.au/dataset/bdr/org/2c7a21c8-b431-43e2-969f-631eaf9b9b71>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=89184039725> ;
+    skos:definition "Goulburn Broken Catchment Management Authority as known by MERIT"@en ;
+    skos:notation "89184039725"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Goulburn Broken Catchment Management Authority"@en ;
+    schema:identifier "https://ror.org/03fjgt095"^^id:ror ;
+    schema:url "https://www.gbcma.vic.gov.au"^^xsd:anyURI ;
+    schema:memberOf <https://linked.data.gov.au/org/vic> ;
+    skos:topConceptOf cs: ;
+    schema:name "Goulburn Broken Catchment Management Authority" .
+
+<https://linked.data.gov.au/dataset/bdr/org/3201d911-5739-429f-ac03-1ca7cb246afc>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=83900830261> ;
+    skos:definition "Wimmera Catchment Management Authority as known by MERIT"@en ;
+    skos:notation "83900830261"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Wimmera Catchment Management Authority"@en ;
+    schema:identifier "https://ror.org/028req278"^^id:ror ;
+    schema:url "https://wcma.vic.gov.au"^^xsd:anyURI ;
+    skos:topConceptOf cs: ;
+    schema:name "Wimmera Catchment Management Authority" .
+
+<https://linked.data.gov.au/dataset/bdr/org/353869cd-28ef-44ab-9e0c-af0904db0384>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=77806505566> ;
+    skos:definition "5 Rivers NRM as known by MERIT"@en ;
+    skos:notation "77806505566"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "5 Rivers NRM"@en ;
+    skos:altLabel "Peel-Harvey Catchment Council Inc." ;
+    schema:url "https://peel-harvey.org.au"^^xsd:anyURI ;
+    skos:topConceptOf cs: ;
+    schema:name "5 Rivers NRM" .
+
+<https://linked.data.gov.au/dataset/bdr/org/35b123b3-e7d7-4cd1-a729-77b5ca568730>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=40627143202> ;
+    skos:definition "Southern Queensland Natural Resources Management Ltd. as known by MERIT"@en ;
+    skos:notation "40627143202"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Southern Queensland Natural Resources Management Ltd."@en ;
+    skos:altLabel "Southern Queensland Landscapes" ;
+    schema:url "https://www.sqlandscapes.org.au"^^xsd:anyURI ;
+    skos:topConceptOf cs: ;
+    schema:name "Southern Queensland Natural Resources Management Ltd." ;
+    schema:alternateName "Southern Queensland Landscapes" .
+
+<https://linked.data.gov.au/dataset/bdr/org/390e9461-b68f-4628-a172-d34ebf7d72c7>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=61661518664> ;
+    skos:definition "Wheatbelt Natural Resource Management Incorporated as known by MERIT"@en ;
+    skos:notation "61661518664"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Wheatbelt Natural Resource Management Incorporated"@en ;
+    skos:topConceptOf cs: ;
+    schema:url "https://www.wheatbeltnrm.org.au"^^xsd:anyURI ;
+    schema:name "Wheatbelt Natural Resource Management Incorporated" .
+
+<https://linked.data.gov.au/dataset/bdr/org/419daa65-d5d1-418c-b4ed-3dc290bd9710>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=38323082163> ;
+    skos:definition "Desert Channels Queensland Ltd as known by MERIT"@en ;
+    skos:notation "38323082163"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Desert Channels Queensland Ltd"@en ;
+    schema:identifier "https://ror.org/026jffy21"^^id:ror ;
+    schema:url "https://www.desertchannels.com.au"^^xsd:anyURI ;
+    skos:topConceptOf cs: ;
+    schema:name "Desert Channels Queensland Ltd" .
+
+<https://linked.data.gov.au/dataset/bdr/org/466e4c0e-a66b-43f6-9970-61917b429db1>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=34256534106> ;
+    skos:definition "Limestone Coast Landscape Board as known by MERIT"@en ;
+    skos:notation "34256534106"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Limestone Coast Landscape Board"@en ;
+    schema:identifier "https://ror.org/0261y6052"^^id:ror ;
+    schema:url "https://lc.landscape.sa.gov.au/"^^xsd:anyURI ;
+    skos:topConceptOf cs: ;
+    schema:name "Limestone Coast Landscape Board" .
+
+<https://linked.data.gov.au/dataset/bdr/org/537a5735-d61c-4b9b-bfeb-25ca414ebc24>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=53106385899> ;
+    skos:definition "Far North Queensland NRM Ltd as known by MERIT"@en ;
+    skos:notation "53106385899"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Far North Queensland NRM Ltd"@en ;
+    skos:altLabel "Terrain NRM" ;
+    skos:topConceptOf cs: ;
+    schema:url "https://terrain.org.au/"^^xsd:anyURI ;
+    schema:name "Far North Queensland NRM Ltd" ;
+    schema:alternateName "Terrain NRM" .
+
+<https://linked.data.gov.au/dataset/bdr/org/5899f65a-e6fa-4fb2-901d-f865a70e89fa>
+    a skos:Concept, schema:Organization ;
+    skos:definition "Central Tablelands Local Land Services as known by MERIT"@en ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Central Tablelands Local Land Services"@en ;
+    skos:topConceptOf cs: ;
+    schema:memberOf <https://linked.data.gov.au/org/nsw> ;
+    schema:url "https://www.nsw.gov.au/departments-and-agencies/local-land-services/lls-regions/central-tablelands"^^xsd:anyURI ;
+    schema:name "Central Tablelands Local Land Services" .
+
+<https://linked.data.gov.au/dataset/bdr/org/5bd961c7-4557-4f30-b124-f3d88c3e32d3>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=83450552896> ;
+    skos:definition "Northern And Yorke Landscape Board as known by MERIT"@en ;
+    skos:notation "83450552896"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Northern and Yorke Landscape Board"@en ;
+    schema:identifier "https://ror.org/04j14wq36"^^id:ror ;
+    schema:url "https://landscape.sa.gov.au/ny"^^xsd:anyURI ;
+    skos:topConceptOf cs: ;
+    schema:name "Northern and Yorke Landscape Board" .
+
+<https://linked.data.gov.au/dataset/bdr/org/5d01a7b0-6e7e-4bd2-ae2c-b590a0d8b4a4>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=86724656359> ;
+    skos:definition "South West Catchments Council as known by MERIT"@en ;
+    skos:notation "86724656359"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "South West Catchments Council"@en ;
+    schema:identifier "https://ror.org/029hjkd64"^^id:ror ;
+    schema:url "https://southwestnrm.org.au"^^xsd:anyURI ;
+    skos:topConceptOf cs: ;
+    schema:name "South West Catchments Council" .
+
+<https://linked.data.gov.au/dataset/bdr/org/6d58497f-4fd7-48e4-8c10-988939452bf8>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=86704088698> ;
+    skos:definition "NRM South as known by MERIT"@en ;
+    skos:notation "86704088698"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "NRM South"@en ;
+    schema:identifier "https://ror.org/04yt2bq22"^^id:ror ;
+    schema:url "https://www.nrmsouth.org.au"^^xsd:anyURI ;
+    skos:topConceptOf cs: ;
+    schema:name "NRM South" .
+
+<https://linked.data.gov.au/dataset/bdr/org/6e2b80f4-0660-4ed1-8414-e329e16b081a>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=53229361440> ;
+    skos:definition "North East Catchment Management Authority as known by MERIT"@en ;
+    skos:notation "53229361440"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "North East Catchment Management Authority"@en ;
+    schema:identifier "https://ror.org/04qgd6y31"^^id:ror ;
+    schema:url "https://necma.vic.gov.au"^^xsd:anyURI ;
+    skos:topConceptOf cs: ;
+    schema:name "North East Catchment Management Authority" .
+
+<https://linked.data.gov.au/dataset/bdr/org/71ea20cd-6f5d-41cd-8ce6-d0016b7e2781>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=86015680466> ;
+    skos:definition "Northern Tasmanian Natural Resource Management Association Inc. as known by MERIT"@en ;
+    skos:notation "86015680466"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Northern Tasmanian Natural Resource Management Association Inc."@en ;
+    schema:identifier "https://ror.org/024y6kb90"^^id:ror ;
+    schema:url "https://www.nrmnorth.org.au"^^xsd:anyURI ;
+    skos:topConceptOf cs: ;
+    schema:name "Northern Tasmanian Natural Resource Management Association Inc." .
+
+<https://linked.data.gov.au/dataset/bdr/org/83242356-b5ff-4172-8ce6-6ee345d1cccf>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=60355974029> ;
+    skos:definition "Corangamite Catchment Management Authority as known by MERIT"@en ;
+    skos:notation "60355974029"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Corangamite Catchment Management Authority"@en ;
+    schema:identifier "https://ror.org/01a77ec19"^^id:ror ;
+    schema:url "https://www.ccma.vic.gov.au"^^xsd:anyURI ;
+    skos:topConceptOf cs: ;
+    schema:name "Corangamite Catchment Management Authority" .
+
+<https://linked.data.gov.au/dataset/bdr/org/84e78d51-ae51-4503-b0ce-b852b050d915>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=94106450355> ;
+    skos:definition "Northern Gulf Resource Management Group Ltd T/A as Gulf Savannah NRM as known by MERIT"@en ;
+    skos:notation "94106450355"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Northern Gulf Resource Management Group Ltd"@en ;
+    schema:identifier "https://ror.org/003cc9018"^^id:ror ;
+    schema:url "https://gulfsavannahnrm.org"^^xsd:anyURI ;
+    skos:topConceptOf cs: ;
+    schema:name "Northern Gulf Resource Management Group Ltd" ;
+    skos:altLabel "Gulf Savannah NRM"@en ;
+    schema:alternateName "Gulf Savannah NRM" .
+
+<https://linked.data.gov.au/dataset/bdr/org/93c7482a-03b0-4d7d-82c4-62dde0c3c67c>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=76642201841> ;
+    skos:definition "Eyre Peninsula Landscape Board as known by MERIT"@en ;
+    skos:notation "76642201841"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Eyre Peninsula Landscape Board"@en ;
+    schema:identifier "https://ror.org/05r3x1k51"^^id:ror ;
+    schema:url "https://www.landscape.sa.gov.au/ep"^^xsd:anyURI ;
+    skos:topConceptOf cs: ;
+    schema:name "Eyre Peninsula Landscape Board" .
+
+<https://linked.data.gov.au/dataset/bdr/org/9b00bbcb-7055-44d5-b4f4-3cfeba9f9274>
+    a skos:Concept, schema:Organization ;
+    skos:definition "Hunter Local Land Services as known by MERIT"@en ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Hunter Local Land Services"@en ;
+    schema:memberOf <https://linked.data.gov.au/org/nsw> ;
+    schema:url "https://www.nsw.gov.au/departments-and-agencies/local-land-services/lls-regions/hunter"^^xsd:anyURI ;
+    skos:topConceptOf cs: ;
+    schema:name "Hunter Local Land Services" .
+
+<https://linked.data.gov.au/dataset/bdr/org/b5839b6e-15f2-4c7f-ac3a-09c6f0c2203a>
+    a skos:Concept, schema:Organization ;
+    skos:definition "Western Local Land Services as known by MERIT"@en ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Western Local Land Services"@en ;
+    schema:url "https://www.nsw.gov.au/departments-and-agencies/local-land-services/lls-regions/western"^^xsd:anyURI ;
+    schema:memberOf <https://linked.data.gov.au/org/nsw> ;
+    skos:topConceptOf cs: ;
+    schema:name "Western Local Land Services" .
+
+<https://linked.data.gov.au/dataset/bdr/org/bc371753-b6e4-449a-8e1d-80a0eab4be64>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=88062514481> ;
+    skos:definition "West Gippsland Catchment Management Authority as known by MERIT"@en ;
+    skos:notation "88062514481"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "West Gippsland Catchment Management Authority"@en ;
+    skos:topConceptOf cs: ;
+    schema:url "https://wgcma.vic.gov.au"^^xsd:anyURI ;
+    schema:memberOf <https://linked.data.gov.au/org/vic> ;
+    schema:name "West Gippsland Catchment Management Authority" .
+
+<https://linked.data.gov.au/dataset/bdr/org/bdc89276-1d5c-46b2-af37-fc896308578a>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=15441877135> ;
+    skos:definition "Northern Agricultural Catchments Council Incorporated as known by MERIT"@en ;
+    skos:notation "15441877135"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Northern Agricultural Catchments Council Incorporated"@en ;
+    skos:topConceptOf cs: ;
+    schema:url "https://www.nacc.com.au"^^xsd:anyURI ;
+    schema:name "Northern Agricultural Catchments Council Incorporated" .
+
+<https://linked.data.gov.au/dataset/bdr/org/c424d98b-0562-42d9-8c70-4876e0f2bbf1>
+    a skos:Concept, schema:Organization ;
+    skos:definition "South East Local Land Services as known by MERIT"@en ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "South East Local Land Services"@en ;
+    skos:topConceptOf cs: ;
+    schema:url "https://www.nsw.gov.au/departments-and-agencies/local-land-services/lls-regions/south-east"^^xsd:anyURI ;
+    schema:memberOf <https://linked.data.gov.au/org/nsw> ;
+    schema:name "South East Local Land Services" .
+
+<https://linked.data.gov.au/dataset/bdr/org/d693dbef-2d94-4caa-a31d-29c5d6eaf520>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=15030795778> ;
+    skos:definition "Southern Gulf NRM Ltd as known by MERIT"@en ;
+    skos:notation "15030795778"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Southern Gulf NRM Ltd"@en ;
+    skos:topConceptOf cs: ;
+    schema:url "https://www.southerngulf.com.au"^^xsd:anyURI ;
+    schema:identifier "15030795778"^^id:ausbn ;
+    schema:name "Southern Gulf NRM Ltd" .
+
+<https://linked.data.gov.au/dataset/bdr/org/df445486-dcec-4e87-9bf8-47a5c85c0906>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=72411984201> ;
+    skos:definition "East Gippsland Catchment Management Authority as known by MERIT"@en ;
+    skos:notation "72411984201"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "East Gippsland Catchment Management Authority"@en ;
+    schema:identifier "https://ror.org/00deh2w15"^^id:ror ;
+    schema:url "https://www.egcma.com.au/"^^xsd:anyURI ;
+    skos:topConceptOf cs: ;
+    schema:name "East Gippsland Catchment Management Authority" .
+
+<https://linked.data.gov.au/dataset/bdr/org/e7d4f7f4-7509-49f5-96ac-c5a7a67ff31e>
+    a skos:Concept, schema:Organization ;
+    skos:definition "Northern Tablelands Local Land Services as known by MERIT"@en ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Northern Tablelands Local Land Services"@en ;
+    skos:topConceptOf cs: ;
+    schema:url "https://www.nsw.gov.au/departments-and-agencies/local-land-services/lls-regions/northern-tablelands"^^xsd:anyURI ;
+    schema:memberOf <https://linked.data.gov.au/org/nsw> ;
+    schema:name "Northern Tablelands Local Land Services" .
+
+<https://linked.data.gov.au/dataset/bdr/org/ead15dea-c4a1-4751-b003-468e520bc973>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=30802469401> ;
+    skos:definition "Fitzroy Basin Association Limited as known by MERIT"@en ;
+    skos:notation "30802469401"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Fitzroy Basin Association Limited"@en ;
+    schema:identifier "https://ror.org/047cm6g78"^^id:ror ;
+    schema:url "https://www.fba.org.au"^^xsd:anyURI ;
+    skos:topConceptOf cs: ;
+    schema:name "Fitzroy Basin Association Limited" .
+
+<https://linked.data.gov.au/dataset/bdr/org/f59fd4aa-253d-404b-bd66-ddad0f68756e>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=15144005229> ;
+    skos:definition "Burnett Mary Regional Group For Natural Resource Management Ltd as known by MERIT"@en ;
+    skos:notation "15144005229"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "Burnett Mary Regional Group For Natural Resource Management Ltd"@en ;
+    schema:identifier "https://ror.org/00vef9663"^^id:ror ;
+    schema:url "https://www.bmrg.org.au"^^xsd:anyURI ;
+    skos:topConceptOf cs: ;
+    schema:name "Burnett Mary Regional Group For Natural Resource Management Ltd" .
+
+<https://linked.data.gov.au/dataset/bdr/org/fd6f2c9d-9531-4302-868a-1276a1adcd94>
+    a skos:Concept, schema:Organization ;
+    rdfs:seeAlso <https://abr.business.gov.au/ABN/View?id=43781945884> ;
+    skos:definition "South Coast Natural Resource Management Inc. as known by MERIT"@en ;
+    skos:notation "43781945884"^^id:ausbn ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:historyNote "Added to the BDR organisations list to support the MERIT projects dataset."@en ;
+    skos:prefLabel "South Coast Natural Resource Management Inc."@en ;
+    schema:identifier "https://ror.org/054rx7a26"^^id:ror ;
+    schema:url "https://www.southcoastnrm.com.au"^^xsd:anyURI ;
+    skos:topConceptOf cs: ;
+    schema:name "South Coast Natural Resource Management Inc." .
+
+<https://linked.data.gov.au/org/nsw>
+    a skos:Concept, schema:Organization ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:prefLabel "State of New South Wales"@en ;
+    schema:identifier "https://ror.org/0067dvq63"^^id:ror ;
+    schema:url "https://www.nsw.gov.au"^^xsd:anyURI ;
+    skos:topConceptOf cs: ;
+    schema:name "State of New South Wales" .
+
+<https://linked.data.gov.au/org/vic>
+    a skos:Concept, schema:Organization ;
+    rdfs:isDefinedBy cs: ;
+    skos:inScheme cs: ;
+    skos:prefLabel "State of Victoria"@en ;
+    schema:identifier "https://ror.org/02xvc5r05"^^id:ror ;
+    schema:url "https://www.vic.gov.au"^^xsd:anyURI ;
+    skos:topConceptOf cs: ;
+    schema:name "State of Victoria" .
+
 cs:
     a skos:ConceptScheme ;
     skos:definition "Organizations known to own & submit data to the Biodiversity Date Repository"@en ;
@@ -2117,6 +2105,7 @@ cs:
         <https://linked.data.gov.au/org/nhm> ,
         <https://linked.data.gov.au/org/npansw> ,
         <https://linked.data.gov.au/org/nrm-organisations> ,
+        <https://linked.data.gov.au/org/nsw> ,
         <https://linked.data.gov.au/org/nsw-bionet> ,
         <https://linked.data.gov.au/org/nsw-daff> ,
         <https://linked.data.gov.au/org/nsw-dcceew> ,
@@ -2159,6 +2148,7 @@ cs:
         <https://linked.data.gov.au/org/unsw> ,
         <https://linked.data.gov.au/org/uom> ,
         <https://linked.data.gov.au/org/uq> ,
+        <https://linked.data.gov.au/org/vic> ,
         <https://linked.data.gov.au/org/vic-deeca> ,
         <https://linked.data.gov.au/org/wa-bio> ,
         <https://linked.data.gov.au/org/wa-dbca> ,
@@ -2169,7 +2159,9 @@ cs:
         <https://linked.data.gov.au/org/wmbaustralia> ,
         <https://linked.data.gov.au/org/wwf-australia> ;
     skos:historyNote
-        """2026-11: Added MERIT orgs
+        """2026-11: Added 35 MERIT recipient organisations
+
+2026-12: Added ROR identifiers, parent organisations and history notes; reconciled ABNs and source links
 
 2026-07: Made VocPub valid
 
@@ -2183,7 +2175,7 @@ This vocabulary was initially developed for the Biodiversity Data Repository and
     skos:prefLabel "BDR Organizations"@en ;
     schema:creator <https://linked.data.gov.au/org/dcceew> ;
     schema:dateCreated "2024-07-09"^^xsd:date ;
-    schema:dateModified "2026-11-30"^^xsd:date ;
+    schema:dateModified "2026-12-01"^^xsd:date ;
     schema:license <http://purl.org/NET/rdflicense/cc-by4.0> ;
     schema:publisher <https://linked.data.gov.au/org/dcceew> ;
     schema:version "2" ;
