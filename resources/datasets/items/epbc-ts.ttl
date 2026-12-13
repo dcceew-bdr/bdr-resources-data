@@ -4,6 +4,7 @@ PREFIX cats: <https://linked.data.gov.au/dataset/epbc/ts/cats/>
 PREFIX d: <https://linked.data.gov.au/dataset/epbc/ts>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 d:
@@ -15,11 +16,16 @@ d:
         cats:extinct ,
         cats:extinct-in-the-wild ,
         cats:vulnerable ;
-    schema:citation "https://www.legislation.gov.au/F2005B02653/latest/text"^^xsd:anyURI ;
+    schema:citation
+        "https://www.legislation.gov.au/F2005B02653/latest/text"^^xsd:anyURI ,
+        "https://www.legislation.gov.au/F2026L01073"^^xsd:anyURI ,
+        "https://www.legislation.gov.au/F2026L01124"^^xsd:anyURI ,
+        "https://www.legislation.gov.au/F2026L01460"^^xsd:anyURI ,
+        "Supplied by Kevin Thiele" ;
     schema:codeRepository "https://github.com/dcceew-bdr/bdr-resources-data/tree/main/source/datasets/ref/epbc-ts"^^xsd:anyURI ;
     schema:creator <https://linked.data.gov.au/org/dcceew> ;
     schema:dateCreated "2026-04-20"^^xsd:date ;
-    schema:dateModified "2026-11-09"^^xsd:date ;
+    schema:dateModified "2026-12-14"^^xsd:date ;
     schema:description """Threatened species as published by a Declaration under s178, s181, and s183 of the Environment Protection and Biodiversity Conservation Act 1999.
 
 The Dataset is subdivided into 6 Containers - one for each category of threatened species - whose IRIs are those of Concepts in the "EPBC Threatened Species Categories" vocabulary (https://linked.data.gov.au/dataset/epbc/ts/cats).
@@ -28,7 +34,9 @@ Plant names are identified using APNI name IRIs where available. Animal taxa are
     schema:license <http://purl.org/NET/rdflicense/cc-by4.0> ;
     schema:name "EPBC Threatened Species" ;
     schema:publisher <https://linked.data.gov.au/org/dcceew> ;
-    schema:version "2" ;
+    schema:startDate "2026-10-31"^^xsd:date ;
+    schema:version "3" ;
+    skos:historyNote "Updated from EPBC list amendments 435 (20 August 2026), 434 (28 August 2026) and 441 (31 October 2026): 15 additions and two transfers from Vulnerable to Endangered. Scientific names reconciled with NSL/APNI and AFD; see source/datasets/ref/epbc-ts/epbc-ts-amendments-2026.csv." ;
 .
 
 cats:conservation-dependent
@@ -40,7 +48,8 @@ cats:conservation-dependent
         afd:3deb7140-b57f-4c54-a55a-4c2e5770dea4 ,
         afd:55518eda-6aff-4057-b99b-f8642daffeef ,
         afd:75d130e6-c6bf-4d94-9f64-7552ce04b783 ,
-        afd:88398d84-527f-4095-bf73-138fed671907 ;
+        afd:88398d84-527f-4095-bf73-138fed671907 ,
+        afd:ac0d16ac-a9c6-4d5d-b502-59811e911e7f ;
 .
 
 cats:critically-endangered
@@ -93,6 +102,7 @@ cats:critically-endangered
         afd:4cb195fd-b127-44cb-ad85-a62d224e9a96 ,
         afd:4f0c4314-0796-45ea-85cf-3f4ca504ab0c ,
         afd:512c4089-6b92-4da6-9dca-1cc7b922922d ,
+        afd:58b1da60-043f-43bc-9932-f0907ac42d9e ,
         afd:5ff29bca-f02f-468f-9f96-9ae956015e01 ,
         afd:60c7cfbe-44a8-498b-be62-18500c31f383 ,
         afd:61d239cd-2b92-496e-8b95-049f56d93fc7 ,
@@ -167,6 +177,7 @@ cats:critically-endangered
         afd:f59939ed-1c5c-439c-9aa5-971a3e6daa2d ,
         afd:f8953f6f-48f4-4daa-8679-45780339de24 ,
         afd:f9a42b9a-7cc6-456a-b8e7-c1fdca1a33e4 ,
+        afd:fb64911e-d3ed-4ce0-87c1-f8f2c6227d0b ,
         afd:fec39cb0-353f-4e20-98d7-f097c4b65e36 ,
         afd:ff3efade-a30e-462a-ad6b-d58d0a98930f ,
         afd:ff59d88c-1e72-4164-8dd1-063634c62f5d ,
@@ -185,6 +196,7 @@ cats:critically-endangered
         apni:110446 ,
         apni:111314 ,
         apni:112406 ,
+        apni:112639 ,
         apni:113051 ,
         apni:113348 ,
         apni:115982 ,
@@ -288,6 +300,7 @@ cats:critically-endangered
         apni:178866 ,
         apni:180770 ,
         apni:180771 ,
+        apni:180921 ,
         apni:180947 ,
         apni:180971 ,
         apni:181006 ,
@@ -332,6 +345,7 @@ cats:critically-endangered
         apni:207842 ,
         apni:208990 ,
         apni:211111 ,
+        apni:211112 ,
         apni:211515 ,
         apni:211518 ,
         apni:211843 ,
@@ -539,6 +553,7 @@ cats:endangered
         afd:4ff2ca2f-f776-4d3a-bad3-6db61de6afbb ,
         afd:518f412b-8c3c-439f-bc53-4ea98d785c3a ,
         afd:5346cce2-f174-4a8e-b4ca-b4be088ac7e0 ,
+        afd:53bdaf8f-d7f9-44bb-9c25-53f2232a83bc ,
         afd:55a527a1-ba94-4f00-87f7-0f54b60d4ba5 ,
         afd:55e18d27-0d27-4dde-91e2-95c4f5ff4e28 ,
         afd:56bf25bb-3f1f-443e-9a8f-9f382d4419a8 ,
@@ -605,6 +620,7 @@ cats:endangered
         afd:991a1b28-9ca7-448a-80d6-360eba273879 ,
         afd:9a977391-19d1-407a-b979-5d0fa4c49f32 ,
         afd:9b31383c-4745-4b8f-a3bd-8b9e91619e47 ,
+        afd:9bc56496-3396-439f-bd67-4c6b23717b6e ,
         afd:9c73df1d-400f-4657-b61c-a216be2a964d ,
         afd:9fe878db-cb42-4934-b27d-d345a09d68df ,
         afd:a2a8fc54-88b7-4b1c-8f1b-ad15998322cd ,
@@ -643,6 +659,7 @@ cats:endangered
         afd:bd9486ed-bdba-45b4-ab1c-73cc2c7a6edf ,
         afd:bdd6e28f-8085-409f-8e63-2afbf0d06d26 ,
         afd:be39baab-b1fe-484a-aafd-6844c52ea655 ,
+        afd:bed205c3-cd89-4130-b722-913656cd4c11 ,
         afd:bf8cbb68-a1ef-44c8-b086-274619303470 ,
         afd:c0508fdb-e903-40a1-9d16-5329fca956ad ,
         afd:c1aad750-971f-4ea8-808e-45f37f88242e ,
@@ -652,6 +669,7 @@ cats:endangered
         afd:c529485a-d037-4677-b94b-6a3d2a579dfd ,
         afd:c64f7dd8-8dbc-4686-b3ac-e7adb2b67bc3 ,
         afd:c6b5ff5a-a991-4972-b5b0-4214141d5bd6 ,
+        afd:c6f6f549-559a-4aab-bf02-2c673f58076f ,
         afd:c8872ea8-5574-4397-ace1-fe6be86451e5 ,
         afd:c94dc6ef-b452-4b39-acb7-7b914b9ebedd ,
         afd:c9c4c977-38ec-4261-9282-24524f9778ac ,
@@ -660,6 +678,7 @@ cats:endangered
         afd:cc917a18-4833-4983-af35-84e65228487e ,
         afd:ccae67ed-5ce5-4767-8b3e-c0243d615c92 ,
         afd:cd651aef-f210-45b1-8652-3a33581d1beb ,
+        afd:cf8161b9-e941-49cb-9f83-75860b34f70b ,
         afd:d1433e40-4176-4632-8d11-30e06e1963bc ,
         afd:d1f1d092-af83-44b2-ba7d-6219ce2be271 ,
         afd:d33b3173-603b-4183-847e-c2ee1cc4df3e ,
@@ -712,6 +731,7 @@ cats:endangered
         apni:106433 ,
         apni:106442 ,
         apni:106548 ,
+        apni:106882 ,
         apni:106933 ,
         apni:107827 ,
         apni:108403 ,
@@ -857,6 +877,7 @@ cats:endangered
         apni:140522 ,
         apni:141458 ,
         apni:144373 ,
+        apni:146910 ,
         apni:147397 ,
         apni:147527 ,
         apni:149911 ,
@@ -984,6 +1005,7 @@ cats:endangered
         apni:188200 ,
         apni:188886 ,
         apni:189027 ,
+        apni:189577 ,
         apni:191290 ,
         apni:191971 ,
         apni:192017 ,
@@ -1026,6 +1048,7 @@ cats:endangered
         apni:212436 ,
         apni:214396 ,
         apni:216055 ,
+        apni:217893 ,
         apni:219742 ,
         apni:219744 ,
         apni:222246 ,
@@ -1066,6 +1089,7 @@ cats:endangered
         apni:242305 ,
         apni:244542 ,
         apni:246710 ,
+        apni:3686589 ,
         apni:3892193 ,
         apni:3895354 ,
         apni:4432940 ,
@@ -1471,7 +1495,6 @@ cats:vulnerable
         afd:4deec9e6-772f-41c6-8910-1a17eef68598 ,
         afd:51a873f5-30e1-4e87-bf2b-455bbde028f6 ,
         afd:539bc9a5-3d64-4de2-9cc5-90aac7518dc6 ,
-        afd:53bdaf8f-d7f9-44bb-9c25-53f2232a83bc ,
         afd:5417442d-bd73-4dd5-ac8d-56d85d7019fe ,
         afd:54cdb91c-74d5-4708-8bf5-46c30000d90b ,
         afd:54f47b9a-6e0c-46af-9d19-31ee9166b50d ,
@@ -1556,6 +1579,7 @@ cats:vulnerable
         afd:bc33a603-3b2b-44d3-a5d7-12485e4533c7 ,
         afd:bd20a15e-c723-49b5-9186-11ec37fb18e3 ,
         afd:be7a08f5-387f-4156-91e2-77f0d3d09d8c ,
+        afd:bf480434-32eb-4219-91d1-4e9cfa4e1b6f ,
         afd:c0e8f4ca-3c7e-4b71-9d8f-992e3e3b07b9 ,
         afd:c0ecc524-4722-457a-bf1f-f67abd660cf8 ,
         afd:c0fd6ffe-8744-4ace-a4c7-7eca07428565 ,
@@ -1565,7 +1589,6 @@ cats:vulnerable
         afd:c4d41c94-ad01-4fc1-a797-032ff6a10233 ,
         afd:c6d51093-2855-44d1-a72b-b612305c7bd3 ,
         afd:c6f58e96-49d4-462e-a104-b1933b3cc4a6 ,
-        afd:c6f6f549-559a-4aab-bf02-2c673f58076f ,
         afd:c7327642-e36d-41d5-b884-59a0180780d2 ,
         afd:c862056c-3c37-4daa-b7c1-a5a0c22f6e15 ,
         afd:c8ddc708-d14a-4e6b-84b0-c3a5d837dda8 ,
