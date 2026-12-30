@@ -2,10 +2,28 @@ PREFIX : <https://linked.data.gov.au/dataset/bdr/datatypes/>
 PREFIX cs: <https://linked.data.gov.au/dataset/bdr/datatypes>
 PREFIX dcat: <http://www.w3.org/ns/dcat#>
 PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX roles: <https://linked.data.gov.au/def/data-roles/>
 PREFIX schema: <https://schema.org/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+# agents
+
+<https://linked.data.gov.au/org/dcceew>
+    a schema:Organization ;
+    schema:name "Department of Climate Change, Energy, the Environment and Water" ;
+    schema:url "https://www.dcceew.gov.au"^^xsd:anyURI ;
+.
+
+<https://linked.data.gov.au/org/bdr-team>
+    a schema:Organization ;
+    schema:name "BDR Team" ;
+    schema:url "https://bdr.gov.au/"^^xsd:anyURI ;
+.
+
+# Datatypes
 
 :MERITCreatorID
     a
@@ -92,12 +110,17 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         rdfs:Datatype ,
         skos:Concept ;
     rdfs:isDefinedBy cs: ;
+    prov:qualifiedAttribution
+        [
+            a prov:Attribution ;
+            prov:agent <https://linked.data.gov.au/org/wam> ;
+            prov:hadRole roles:identifierAuthority ;
+        ] ;
     skos:definition "Western Australian Museum Number - a catalogue number issued by the WA Museum"@en ;
     skos:historyNote "Defined by BDR admin as real datatype expected in data from WA but also as an example" ;
     skos:inScheme cs: ;
     skos:prefLabel "WAM Number"@en ;
     skos:topConceptOf cs: ;
-    dcat:contactPoint <https://linked.data.gov.au/org/wam> ;
 .
 
 :act-atlas
@@ -246,7 +269,8 @@ cs:
         <https://linked.data.gov.au/org/bdr-team> ,
         <https://linked.data.gov.au/org/dcceew> ;
     schema:dateCreated "2024-07-09"^^xsd:date ;
-    schema:dateModified "2026-10-19"^^xsd:date ;
+    schema:dateModified "2026-12-30"^^xsd:date ;
+    schema:codeRepository "https://github.com/dcceew-bdr/bdr-resources-data"^^xsd:anyURI ;
     schema:license <http://purl.org/NET/rdflicense/cc-by4.0> ;
     schema:publisher <https://linked.data.gov.au/org/dcceew> ;
     schema:version "3" ;
