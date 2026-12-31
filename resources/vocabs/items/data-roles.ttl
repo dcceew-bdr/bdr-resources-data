@@ -38,6 +38,19 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     skos:prefLabel "ISO CI Role Code codes"@en ;
 .
 
+:identifierAuthority
+    a skos:Concept ;
+    reg:status status:addition ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "An agent responsible for the rules governing how identifiers are assigned and managed within an identification system."@en ;
+    skos:historyNote "Proposed by the Biodiversity Data Repository team in 2026 to describe the authority behind identifiers represented by RDF datatypes."@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "identifier authority"@en ;
+    skos:scopeNote "Use this role for the agent that governs the identifier system. Publishing a dataset, supplying records or defining an RDF datatype alone does not establish this responsibility."@en ;
+    skos:topConceptOf cs: ;
+    schema:contributor <https://linked.data.gov.au/org/bdr-team> ;
+.
+
 :projectLead
     a skos:Concept ;
     reg:status status:addition ;
@@ -367,6 +380,7 @@ cs:
         :distributor ,
         :editor ,
         :funder ,
+        :identifierAuthority ,
         :mediator ,
         :originator ,
         :owner ,
@@ -388,15 +402,16 @@ cs:
     skos:prefLabel "IDN Role Codes"@en ;
     prov:qualifiedDerivation
         [
-            prov:entity cs: ;
-            prov:hadRole <https://linked.data.gov.au/def/vocdermods/none> ;
+            prov:entity <https://raw.githubusercontent.com/AGLDWG/data-roles/cc4edc594717ac0a1438597c49282256e271a499/rdf/_vocabulary.ttl> ;
+            prov:hadRole <https://linked.data.gov.au/def/vocdermods/extension> ;
         ] ;
     schema:citation "http://iso.kurrawong.net/vocab/CI_RoleCode"^^xsd:anyURI ;
+    schema:codeRepository "https://github.com/AGLDWG/data-roles"^^xsd:anyURI ;
     schema:copyrightNotice "(c) Australian Government Linked Data Working Group, 2025" ;
     schema:creator <https://linked.data.gov.au/org/idn> ;
     schema:dateCreated "2024-02-28"^^xsd:date ;
     schema:dateIssued "2024-02-28"^^xsd:date ;
-    schema:dateModified "2025-07-08"^^xsd:date ;
+    schema:dateModified "2026-12-30"^^xsd:date ;
     schema:license <http://purl.org/NET/rdflicense/cc-by4.0> ;
     schema:publisher <https://linked.data.gov.au/org/agldwg> ;
 .

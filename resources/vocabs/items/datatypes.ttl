@@ -1,11 +1,33 @@
 PREFIX : <https://linked.data.gov.au/dataset/bdr/datatypes/>
+PREFIX abis: <https://linked.data.gov.au/def/abis/>
 PREFIX cs: <https://linked.data.gov.au/dataset/bdr/datatypes>
 PREFIX dcat: <http://www.w3.org/ns/dcat#>
 PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX ex: <https://example.org/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX roles: <https://linked.data.gov.au/def/data-roles/>
 PREFIX schema: <https://schema.org/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX tern: <https://w3id.org/tern/ontologies/tern/>
+PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+# agents
+
+<https://linked.data.gov.au/org/dcceew>
+    a schema:Organization ;
+    schema:name "Department of Climate Change, Energy, the Environment and Water" ;
+    schema:url "https://www.dcceew.gov.au"^^xsd:anyURI ;
+.
+
+<https://linked.data.gov.au/org/bdr-team>
+    a schema:Organization ;
+    schema:name "BDR Team" ;
+    schema:url "https://bdr.gov.au/"^^xsd:anyURI ;
+.
+
+# Datatypes
 
 :MERITCreatorID
     a
@@ -15,7 +37,22 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     skos:definition "String literal type that represents the unique identifier for Person in the Creator role of a MERIT submission to the BDR."@en ;
     skos:historyNote "Defined by TERN Australia for use the BDR." ;
     skos:inScheme cs: ;
-    skos:prefLabel "MERITCreatorID"@en ;
+    skos:prefLabel "MERIT Creator ID"@en ;
+    skos:example
+        """A person identified in MERIT by the identifier 123456 is recorded as the creator of a dataset submitted to the BDR.
+
+        PREFIX dt: <https://linked.data.gov.au/dataset/bdr/datatypes/>
+
+        ex:dataset-001
+            a schema:Dataset ;
+            schema:creator ex:person-001 ;
+        .
+
+        ex:person-001
+            a schema:Person ;
+            schema:identifier "123456"^^dt:MERITCreatorID ;
+        .
+    """@en ;
     skos:topConceptOf cs: ;
     dcat:contactPoint <https://linked.data.gov.au/org/tern> ;
 .
@@ -28,20 +65,43 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     skos:definition "String literal type that represents the unique identifier for a Project in MERIT."@en ;
     skos:historyNote "Defined by TERN Australia for use the BDR." ;
     skos:inScheme cs: ;
-    skos:prefLabel "MERITProjectID"@en ;
+    skos:prefLabel "MERIT Project ID"@en ;
+    skos:example
+        """A dataset submitted to the BDR as part of a MERIT project is identified using the project's unique identifier assigned by MERIT.
+
+        PREFIX dt: <https://linked.data.gov.au/dataset/bdr/datatypes/>
+
+        ex:dataset-001
+            a schema:Dataset ;
+            schema:identifier "12345678-abcd-4def-8123-123456789abc"^^dt:MERITProjectID ;
+        .
+    """@en ;
     skos:topConceptOf cs: ;
     dcat:contactPoint <https://linked.data.gov.au/org/tern> ;
 .
 
-:MonitorGitSHA1
+:monitorGitSHA1
     a
         rdfs:Datatype ,
         skos:Concept ;
+    dcterms:replaces :MonitorGitSHA1 ;
     rdfs:isDefinedBy cs: ;
-    skos:definition "The GIT SHA hash of the version of the MONITOR application"@en ;
-    skos:historyNote "Defined by BDR admin for the ingestion of MONITOR data" ;
+    skos:definition "A Git SHA-1 commit hash identifying a revision of a resource referenced in the provenance of a MONITOR submission."@en ;
+    skos:historyNote "Defined by the BDR for MONITOR data ingestion. The local name was changed from MonitorGitSHA1 to monitorGitSHA1 to match the datatype IRI used in production."@en ;
     skos:inScheme cs: ;
     skos:prefLabel "MONITOR Git SHA1 Hash"@en ;
+    skos:example
+        """A MONITOR submission records which revision of the TERN ontology it used. The repository URL identifies the source and the commit hash identifies the revision.
+
+        PREFIX dt: <https://linked.data.gov.au/dataset/bdr/datatypes/>
+        PREFIX ex: <https://example.org/>
+        PREFIX schema: <https://schema.org/>
+
+        ex:tern-ontology-revision
+            schema:url <https://github.com/ternaustralia/ontology_tern> ;
+            schema:identifier "58e97a6b721b0400bf6d99b555b50ff00978c3f0"^^dt:monitorGitSHA1 ;
+        .
+"""@en ;
     skos:topConceptOf cs: ;
     dcat:contactPoint <https://linked.data.gov.au/org/merit> ;
 .
@@ -57,6 +117,15 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     skos:inScheme cs: ;
     skos:prefLabel "NSL rank code"@en ;
     skos:scopeNote "Code strings are preserved verbatim, including case, whitespace and punctuation. This datatype identifies the source coding system; it does not establish an approved mapping to a taxonomic rank concept or restrict values to a particular BDR dataset snapshot."@en ;
+    skos:example
+        """A taxonomic rank vocabulary preserves the Australian National Species List code for the rank of superorder.
+
+        ex:superorder
+            a skos:Concept ;
+            skos:prefLabel "Superorder"@en ;
+            skos:notation "superorder"^^:NSLRankCode ;
+        .
+    """@en ;
     skos:topConceptOf cs: ;
     schema:dateCreated "2026-10-19"^^xsd:date ;
 .
@@ -67,9 +136,17 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         skos:Concept ;
     dcterms:replaces <https://linked.data.gov.au/dataset/bdr/datatypes/recordID/NT-Atlas> ;
     rdfs:isDefinedBy cs: ;
-    skos:definition "An identifier for a NT Fauna Atlas record" ;
+    skos:definition "An identifier for a NT Fauna Atlas record"@en ;
     skos:inScheme cs: ;
-    skos:prefLabel "NT Atlas recordID" ;
+    skos:prefLabel "NT Atlas recordID"@en ;
+    skos:example
+        """A ranger records a wallaby sighting in the NT Fauna Atlas. The BDR retains the source record identifier.
+
+        ex:record-001
+            a abis:BiodiversityRecord ;
+            schema:identifier "730001"^^:NT-Atlas ;
+        .
+    """@en ;
     skos:topConceptOf cs: ;
     dcat:contactPoint <https://linked.data.gov.au/org/NT-Atlas> ;
 .
@@ -80,9 +157,17 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         skos:Concept ;
     dcterms:replaces <https://linked.data.gov.au/dataset/bdr/datatypes/recordID/Qld-WildNet> ;
     rdfs:isDefinedBy cs: ;
-    skos:definition "An identifier for a WildNet platform record" ;
+    skos:definition "An identifier for a WildNet platform record"@en ;
     skos:inScheme cs: ;
-    skos:prefLabel "Qld WildNet recordID" ;
+    skos:prefLabel "Qld WildNet recordID"@en ;
+    skos:example
+        """A survey team reports a koala sighting to Queensland WildNet. The BDR retains the source record identifier.
+
+        ex:record-002
+            a abis:BiodiversityRecord ;
+            schema:identifier "730002"^^:Qld-WildNet ;
+        .
+    """@en ;
     skos:topConceptOf cs: ;
     dcat:contactPoint <https://linked.data.gov.au/org/qld-wildnet> ;
 .
@@ -92,12 +177,25 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         rdfs:Datatype ,
         skos:Concept ;
     rdfs:isDefinedBy cs: ;
+    prov:qualifiedAttribution
+        [
+            a prov:Attribution ;
+            prov:agent <https://linked.data.gov.au/org/wam> ;
+            prov:hadRole roles:identifierAuthority ;
+        ] ;
     skos:definition "Western Australian Museum Number - a catalogue number issued by the WA Museum"@en ;
-    skos:historyNote "Defined by BDR admin as real datatype expected in data from WA but also as an example" ;
+    skos:historyNote "Defined by BDR admin as real datatype expected in data from WA but also as an example"@en ;
     skos:inScheme cs: ;
     skos:prefLabel "WAM Number"@en ;
+    skos:example
+        """A preserved beetle specimen carries the catalogue number assigned to it by the Western Australian Museum.
+
+        ex:beetle-specimen
+            a tern:MaterialSample ;
+            schema:identifier "ENT-012345"^^:WamNumber ;
+        .
+    """@en ;
     skos:topConceptOf cs: ;
-    dcat:contactPoint <https://linked.data.gov.au/org/wam> ;
 .
 
 :act-atlas
@@ -106,9 +204,17 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         skos:Concept ;
     dcterms:replaces <https://linked.data.gov.au/dataset/bdr/datatypes/recordID/act-atlas> ;
     rdfs:isDefinedBy cs: ;
-    skos:definition "An identifier for an ACT Wildlife Atlas record" ;
+    skos:definition "An identifier for an ACT Wildlife Atlas record"@en ;
     skos:inScheme cs: ;
-    skos:prefLabel "act-atlas recordID" ;
+    skos:prefLabel "act-atlas recordID"@en ;
+    skos:example
+        """A volunteer contributes a frog sighting to the ACT Wildlife Atlas. The BDR retains the source record identifier.
+
+        ex:record-003
+            a abis:BiodiversityRecord ;
+            schema:identifier "730003"^^:act-atlas ;
+        .
+    """@en ;
     skos:topConceptOf cs: ;
     dcat:contactPoint <https://linked.data.gov.au/org/act-atlas> ;
 .
@@ -119,9 +225,17 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         skos:Concept ;
     dcterms:replaces <https://linked.data.gov.au/dataset/bdr/datatypes/recordID/bdbsa> ;
     rdfs:isDefinedBy cs: ;
-    skos:definition "An identifier for a Biodiversity Database of South Australia record" ;
+    skos:definition "An identifier for a Biodiversity Database of South Australia record"@en ;
     skos:inScheme cs: ;
-    skos:prefLabel "bdbsa recordID" ;
+    skos:prefLabel "bdbsa recordID"@en ;
+    skos:example
+        """A botanist submits a native orchid observation to the Biodiversity Database of South Australia. The BDR retains the source record identifier.
+
+        ex:record-004
+            a abis:BiodiversityRecord ;
+            schema:identifier "730004"^^:bdbsa ;
+        .
+    """@en ;
     skos:topConceptOf cs: ;
     dcat:contactPoint <https://linked.data.gov.au/org/bdbsa> ;
 .
@@ -132,9 +246,17 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         skos:Concept ;
     dcterms:replaces <https://linked.data.gov.au/dataset/bdr/datatypes/recordID/birdlife> ;
     rdfs:isDefinedBy cs: ;
-    skos:definition "An identifier for an Australian Bird science and conservation Organization record" ;
+    skos:definition "An identifier for an Australian Bird science and conservation Organization record"@en ;
     skos:inScheme cs: ;
-    skos:prefLabel "birdlife recordID" ;
+    skos:prefLabel "birdlife recordID"@en ;
+    skos:example
+        """A birdwatcher reports a shorebird sighting to BirdLife Australia. The BDR retains the source record identifier.
+
+        ex:record-005
+            a abis:BiodiversityRecord ;
+            schema:identifier "730005"^^:birdlife ;
+        .
+    """@en ;
     skos:topConceptOf cs: ;
     dcat:contactPoint <https://linked.data.gov.au/org/birdlife> ;
 .
@@ -147,11 +269,31 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         <https://linked.data.gov.au/dataset/bdr/datatypes/recordID/CSIRO> ,
         <https://linked.data.gov.au/dataset/bdr/datatypes/recordID/csiro> ;
     rdfs:isDefinedBy cs: ;
-    skos:definition "An identifier for a CSIRO Environment record" ;
+    skos:definition "An identifier for a CSIRO Environment record"@en ;
     skos:inScheme cs: ;
-    skos:prefLabel "CSIRO recordID" ;
+    skos:prefLabel "CSIRO recordID"@en ;
+    skos:example
+        """CSIRO Environment records a fish observation during a reef survey. The BDR retains the source record identifier.
+
+        ex:record-006
+            a abis:BiodiversityRecord ;
+            schema:identifier "730006"^^:csiro ;
+        .
+    """@en ;
     skos:topConceptOf cs: ;
     dcat:contactPoint <https://linked.data.gov.au/org/csiro-environment> ;
+.
+
+:DataLicenceAgreementReference
+    a
+        rdfs:Datatype ,
+        skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "A reference supplied by the data provider to identify the licence agreement with DCCEEW that governs use of a dataset."@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "Data Licence Agreement Reference"@en ;
+    skos:topConceptOf cs: ;
+    dcat:contactPoint <https://linked.data.gov.au/org/bdr-team> ;
 .
 
 :nsw-bionet
@@ -160,9 +302,17 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         skos:Concept ;
     dcterms:replaces <https://linked.data.gov.au/dataset/bdr/datatypes/recordID/nsw-bionet> ;
     rdfs:isDefinedBy cs: ;
-    skos:definition "An identifier for a NSW BioNet record" ;
+    skos:definition "An identifier for a NSW BioNet record"@en ;
     skos:inScheme cs: ;
-    skos:prefLabel "nsw-bionet recordID" ;
+    skos:prefLabel "nsw-bionet recordID"@en ;
+    skos:example
+        """A survey team submits an owl observation to NSW BioNet. The BDR retains the source record identifier.
+
+        ex:record-007
+            a abis:BiodiversityRecord ;
+            schema:identifier "730007"^^:nsw-bionet ;
+        .
+    """@en ;
     skos:topConceptOf cs: ;
     dcat:contactPoint <https://linked.data.gov.au/org/nsw-bionet> ;
 .
@@ -173,9 +323,17 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         skos:Concept ;
     dcterms:replaces <https://linked.data.gov.au/dataset/bdr/datatypes/recordID/tas-nva> ;
     rdfs:isDefinedBy cs: ;
-    skos:definition "An identifier for a Tasmanian Natural Values Atlas record" ;
+    skos:definition "An identifier for a Tasmanian Natural Values Atlas record"@en ;
     skos:inScheme cs: ;
-    skos:prefLabel "tas-nva recordID" ;
+    skos:prefLabel "tas-nva recordID"@en ;
+    skos:example
+        """A field officer records a devil sighting in the Tasmanian Natural Values Atlas. The BDR retains the source record identifier.
+
+        ex:record-008
+            a abis:BiodiversityRecord ;
+            schema:identifier "730008"^^:tas-nva ;
+        .
+    """@en ;
     skos:topConceptOf cs: ;
     dcat:contactPoint <https://linked.data.gov.au/org/tas-nva> ;
 .
@@ -186,9 +344,17 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         skos:Concept ;
     dcterms:replaces <https://linked.data.gov.au/dataset/bdr/datatypes/recordID/vic-deeca> ;
     rdfs:isDefinedBy cs: ;
-    skos:definition "An identifier for a Vic Department of Energy, Environment and Climate Action record" ;
+    skos:definition "An identifier for a Vic Department of Energy, Environment and Climate Action record"@en ;
     skos:inScheme cs: ;
-    skos:prefLabel "vic-deeca recordID" ;
+    skos:prefLabel "vic-deeca recordID"@en ;
+    skos:example
+        """The Victorian Department of Energy, Environment and Climate Action records a glider sighting. The BDR retains the source record identifier.
+
+        ex:record-009
+            a abis:BiodiversityRecord ;
+            schema:identifier "730009"^^:vic-deeca ;
+        .
+    """@en ;
     skos:topConceptOf cs: ;
     dcat:contactPoint <https://linked.data.gov.au/org/vic-deeca> ;
 .
@@ -199,9 +365,17 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         skos:Concept ;
     dcterms:replaces <https://linked.data.gov.au/dataset/bdr/datatypes/recordID/wa-bio> ;
     rdfs:isDefinedBy cs: ;
-    skos:definition "An identifier for a Dandjoo biodiversity data platform record" ;
+    skos:definition "An identifier for a Dandjoo biodiversity data platform record"@en ;
     skos:inScheme cs: ;
-    skos:prefLabel "wa-bio recordID" ;
+    skos:prefLabel "wa-bio recordID"@en ;
+    skos:example
+        """A botanist submits a banksia observation through the Dandjoo biodiversity data platform in Western Australia. The BDR retains the source record identifier.
+
+        ex:record-010
+            a abis:BiodiversityRecord ;
+            schema:identifier "730010"^^:wa-bio ;
+        .
+    """@en ;
     skos:topConceptOf cs: ;
     dcat:contactPoint <https://linked.data.gov.au/org/wa-bio> ;
 .
@@ -210,43 +384,77 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     a
         rdfs:Datatype ,
         skos:Concept ;
-    dcterms:replaces :MERITSampleID ;
     rdfs:isDefinedBy cs: ;
     skos:definition "String literal type that represents the unique identifier for Sample in the of a MERIT submission to the BDR."@en ;
-    skos:historyNote "Defined by TERN Australia for use the BDR." ;
+    skos:historyNote "Defined by TERN Australia for use the BDR."@en ;
     skos:inScheme cs: ;
-    skos:prefLabel "MERITSampleID"@en ;
+    skos:prefLabel "MERIT Sample ID"@en ;
+    skos:example
+        """A field team collects a leaf sample for a MERIT project. The sample retains its MERIT identifier when the survey data is submitted to the BDR.
+
+        ex:leaf-sample
+            a tern:MaterialSample ;
+            schema:identifier "12345678_abcd_4def_8123_123456789abc_a1b2c3d4e5"^^:MERITSampleID ;
+        .
+    """@en ;
+    skos:topConceptOf cs: ;
+    dcat:contactPoint <https://linked.data.gov.au/org/tern> ;
+.
+
+:MERITTransectID
+   a
+        rdfs:Datatype ,
+        skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "An identifier for a survey transect recorded in MONITOR as part of a MERIT project."@en ;
+    skos:historyNote "Defined by TERN Australia for use the BDR."@en ;
+    skos:inScheme cs: ;
+    skos:prefLabel "MERIT Transect ID"@en ;
     skos:topConceptOf cs: ;
     dcat:contactPoint <https://linked.data.gov.au/org/tern> ;
 .
 
 cs:
     a skos:ConceptScheme ;
+    dcat:contactPoint
+        [
+            a vcard:Kind ;
+            vcard:fn "BDR team – questions about datatype meanings and usage"@en ;
+            vcard:hasEmail <mailto:bdr@dcceew.gov.au> ;
+        ] ,
+        [
+            a vcard:Kind ;
+            vcard:fn "BDR Datatypes – report an error or suggest a change on GitHub"@en ;
+            vcard:hasURL <https://github.com/dcceew-bdr/bdr-resources-data/issues> ;
+        ] ;
     skos:definition "Literal datatypes defined for use within the Biodiversity Data Repository"@en ;
     skos:hasTopConcept
-        :MERITCreatorID ,
-        :MERITProjectID ,
-        :MERITSampleID ,
-        :MonitorGitSHA1 ,
-        :NSLRankCode ,
-        :NT-Atlas ,
-        :Qld-WildNet ,
-        :WamNumber ,
         :act-atlas ,
         :bdbsa ,
         :birdlife ,
         :csiro ,
+        :DataLicenceAgreementReference ,
+        :MERITCreatorID ,
+        :MERITProjectID ,
+        :MERITSampleID ,
+        :MERITTransectID ,
+        :monitorGitSHA1 ,
+        :NSLRankCode ,
         :nsw-bionet ,
+        :NT-Atlas ,
+        :Qld-WildNet ,
         :tas-nva ,
         :vic-deeca ,
-        :wa-bio ;
-    skos:historyNote "This vocabulary was developed for the Biodiversity Data Repository and is live in that it grows with new data submissions that use define new datatypes" ;
+        :wa-bio ,
+        :WamNumber ;
+    skos:historyNote "This vocabulary was developed for the Biodiversity Data Repository and is live in that it grows with new data submissions that use define new datatypes"@en ;
     skos:prefLabel "BDR Datatypes"@en ;
     schema:creator
         <https://linked.data.gov.au/org/bdr-team> ,
         <https://linked.data.gov.au/org/dcceew> ;
     schema:dateCreated "2024-07-09"^^xsd:date ;
-    schema:dateModified "2026-10-19"^^xsd:date ;
+    schema:dateModified "2026-12-31"^^xsd:date ;
+    schema:codeRepository "https://github.com/dcceew-bdr/bdr-resources-data"^^xsd:anyURI ;
     schema:license <http://purl.org/NET/rdflicense/cc-by4.0> ;
     schema:publisher <https://linked.data.gov.au/org/dcceew> ;
     schema:version "3" ;
