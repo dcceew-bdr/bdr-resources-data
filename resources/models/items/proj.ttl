@@ -72,9 +72,9 @@ prov:hadRole
 
 prov:qualifiedAssociation
     a owl:ObjectProperty ;
-    rdfs:domain prov:Association ;
+    rdfs:domain prov:Activity ;
     rdfs:isDefinedBy prov: ;
-    rdfs:range prov:Activity ;
+    rdfs:range prov:Association ;
     skos:example "See example for schema:Project" ;
     skos:historyNote "Taken unchanged from schema.org" ;
     schema:description "An assignment of responsibility to an agent for an activity, indicating that the agent had a role in the activity." ;
