@@ -11,6 +11,16 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX time: <http://www.w3.org/2006/time#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
+# Agents
+
+<https://linked.data.gov.au/org/dcceew>
+    a schema:Organization ;
+    schema:name "Department of Climate Change, Energy, the Environment and Water" ;
+    schema:url "https://www.dcceew.gov.au"^^xsd:anyURI ;
+.
+
+# Terms
+
 geo:Geometry
     a owl:Class ;
     rdfs:isDefinedBy skos: ;
@@ -122,7 +132,7 @@ ont:
     schema:creator <https://linked.data.gov.au/org/dcceew> ;
     schema:dateCreated "2023-10-15"^^xsd:date ;
     schema:dateIssued "2025-04-30"^^xsd:date ;
-    schema:dateModified "2026-11-09"^^xsd:date ;
+    schema:dateModified "2026-12-31"^^xsd:date ;
     schema:description "This model is for describing Projects where Project is defined as 'An Activity that requires concerted effort following a Plan in pursuit of an objective'" ;
     schema:license <http://purl.org/NET/rdflicense/cc-by4.0> ;
     schema:name "Project Model" ;
@@ -149,7 +159,7 @@ schema:Project
     rdfs:subClassOf prov:Activity ;
     skos:example "" ;
     skos:historyNote "Taken unchanged from schema.org" ;
-    skos:usageNote "Use properties from Organization, subOrganization/parentOrganization to indicate project sub-structures." ;
+    skos:scopeNote "Use properties from Organization, subOrganization/parentOrganization to indicate project sub-structures." ;
     schema:description "An enterprise (potentially individual but typically collaborative), planned to achieve a particular aim." ;
     schema:name "Project" ;
 .
@@ -168,7 +178,7 @@ schema:isPartOf
     rdfs:isDefinedBy <https://schema.org> ;
     skos:example "See example for schema:Project" ;
     skos:historyNote "Taken unchanged from schema.org" ;
-    skos:usageNote "" ;
+    skos:scopeNote "" ;
     schema:description "Indicates an item that this item is part of." ;
     schema:name "is part of" ;
 .
@@ -178,7 +188,7 @@ schema:keywords
     rdfs:isDefinedBy <https://schema.org> ;
     skos:example "See example for schema:Project" ;
     skos:historyNote "Taken unchanged from schema.org" ;
-    skos:usageNote "You SHOULD indicate Concepts from a SKOS Concept Scheme but literal tage MAY be used" ;
+    skos:scopeNote "You SHOULD indicate Concepts from a SKOS Concept Scheme but literal tage MAY be used" ;
     schema:description "Keywords or tags used to describe some item." ;
     schema:name "keywords" ;
 .
